@@ -31,20 +31,6 @@ public:
             }
         }
          return ans;
-        
-
-
-    //     vector<vector<int>> ans;
-    //    int sum=0;
-    //    int n= nums.size();
-    //    for(int i =0;i<=n-1;i++){
-    //         for(int j=i+1;j<=n-1;j++){
-    //             sum= nums[i]+nums[j];
-    //             if(sum==num[i])
-    //                 return {i,j,k};
-    //         }
-    //    }
-    //    return ans;
     }
 
 };
