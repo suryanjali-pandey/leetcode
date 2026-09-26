@@ -22,7 +22,7 @@ public:
                     j++;
                     k--;
 
-                    while(j<k && nums[j]==nums[j-1]) 
+                    while(j<k && nums[j]==nums[j-1]) //since in else part u r inc j and dec k 'j<k' condition req
                         j++;
                     while(j<k && nums[k]==nums[k+1])
                         k--;
