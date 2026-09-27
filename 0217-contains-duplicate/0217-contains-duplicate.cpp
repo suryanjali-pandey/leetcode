@@ -11,7 +11,7 @@ public:
         // }
         // return false;
 
-        unordered_set <int> us;
+        unordered_set <int> us; // using hashset (above using map)
         for(int i = 0;i<nums.size();i++){
             us.insert(nums[i]);
         }
