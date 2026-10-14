@@ -11,17 +11,18 @@
  */
 class Solution {
 public:
-    vector<int>ans;
+    
     vector<int> inorderTraversal(TreeNode* root) {
-        solve(root);
+        vector<int>ans; //local vector
+        solve(root,ans);
         return ans;
     }
 
-        void solve(TreeNode* root){
+        void solve(TreeNode* root, vector<int>&ans){ //using refrence ..we store in same place agn & agn
             if(root == nullptr)
                 return;
-            solve(root->left);
+            solve(root->left,ans);
             ans.push_back(root->val);
-            solve(root-> right);
+            solve(root-> right,ans);
         }
 };
