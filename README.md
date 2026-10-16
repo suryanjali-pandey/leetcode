@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/suryanjali-pandey/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/suryanjali-pandey/leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 ## Hash Table
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/suryanjali-pandey/leetcode/tree/master/0217-contains-duplicate) |
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/suryanjali-pandey/leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 ## Divide and Conquer
 |  |
@@ -93,4 +95,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
