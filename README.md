@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suryanjali-pandey/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/suryanjali-pandey/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/suryanjali-pandey/leetcode/tree/master/0238-product-of-array-except-self) |
+| [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/suryanjali-pandey/leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 ## Hash Table
 |  |
@@ -85,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/suryanjali-pandey/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/suryanjali-pandey/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
