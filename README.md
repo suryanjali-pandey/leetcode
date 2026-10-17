@@ -18,11 +18,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/suryanjali-pandey/leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/suryanjali-pandey/leetcode/tree/master/0217-contains-duplicate) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/suryanjali-pandey/leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -70,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/suryanjali-pandey/leetcode/tree/master/0011-container-with-most-water) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/suryanjali-pandey/leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Linked List
 |  |
 | ------- |
@@ -100,8 +104,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 <!---LeetCode Topics End-->
