@@ -24,12 +24,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/suryanjali-pandey/leetcode/tree/master/0217-contains-duplicate) |
+| [0264-ugly-number-ii](https://github.com/suryanjali-pandey/leetcode/tree/master/0264-ugly-number-ii) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/suryanjali-pandey/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suryanjali-pandey/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0264-ugly-number-ii](https://github.com/suryanjali-pandey/leetcode/tree/master/0264-ugly-number-ii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0264-ugly-number-ii](https://github.com/suryanjali-pandey/leetcode/tree/master/0264-ugly-number-ii) |
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -147,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/suryanjali-pandey/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Math
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/suryanjali-pandey/leetcode/tree/master/0264-ugly-number-ii) |
 <!---LeetCode Topics End-->
