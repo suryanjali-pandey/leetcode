@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/suryanjali-pandey/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
+| [1338-reduce-array-size-to-the-half](https://github.com/suryanjali-pandey/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/suryanjali-pandey/leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/suryanjali-pandey/leetcode/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/suryanjali-pandey/leetcode/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/suryanjali-pandey/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [1338-reduce-array-size-to-the-half](https://github.com/suryanjali-pandey/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Dynamic Programming
 |  |
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/suryanjali-pandey/leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/suryanjali-pandey/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
+| [1338-reduce-array-size-to-the-half](https://github.com/suryanjali-pandey/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/suryanjali-pandey/leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -78,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/suryanjali-pandey/leetcode/tree/master/0011-container-with-most-water) |
+| [1338-reduce-array-size-to-the-half](https://github.com/suryanjali-pandey/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/suryanjali-pandey/leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Linked List
@@ -131,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/suryanjali-pandey/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
+| [1338-reduce-array-size-to-the-half](https://github.com/suryanjali-pandey/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/suryanjali-pandey/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Quickselect
