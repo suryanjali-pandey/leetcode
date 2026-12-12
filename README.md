@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/suryanjali-pandey/leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/suryanjali-pandey/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suryanjali-pandey/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0264-ugly-number-ii](https://github.com/suryanjali-pandey/leetcode/tree/master/0264-ugly-number-ii) |
 | [0494-target-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0494-target-sum) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/suryanjali-pandey/leetcode/tree/master/0070-climbing-stairs) |
 | [0264-ugly-number-ii](https://github.com/suryanjali-pandey/leetcode/tree/master/0264-ugly-number-ii) |
 ## Bucket Sort
 |  |
@@ -203,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0494-target-sum) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/suryanjali-pandey/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
