@@ -1,20 +1,22 @@
 class Solution {
 public:
-    int solve(int i, int n, vector<int>& dp) {
 
-        if(i == n) 
-            return 1;
-        if(i > n) 
+    int helper(int n, int i, vector<int>& dp){
+        if(i == n)      // reached the destination and got a valid way
+            return 1;   //dp[i] stores no of ways from tht idx , while i checks whether reached the destination 
+        if(i>n)         //crossed destination , but invalid
             return 0;
-        if(dp[i] != -1) 
+        if(dp[i]!=-1)   //coming for 2nd time ..use the value
             return dp[i];
-        int oneStep = solve(i + 1, n, dp);
-        int twoSteps = solve(i + 2, n, dp);
-        return dp[i] = oneStep + twoSteps;
-    }
+        int stepone = helper(n,i+1,dp);    //else do this 
+        int steptwo =helper(n,i+2,dp);
 
+        return dp[i] = stepone+steptwo;
+        
+    }
     int climbStairs(int n) {
-        vector<int> dp(n + 1, -1);
-        return solve(0, n, dp);
+        vector<int>dp(n+1,-1);
+        return helper(n,0,dp);
+
     }
 };
