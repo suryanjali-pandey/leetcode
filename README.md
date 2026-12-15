@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/suryanjali-pandey/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/suryanjali-pandey/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/suryanjali-pandey/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0416-partition-equal-subset-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0494-target-sum) |
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suryanjali-pandey/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/suryanjali-pandey/leetcode/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/suryanjali-pandey/leetcode/tree/master/0264-ugly-number-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0494-target-sum) |
 ## Prefix Sum
 |  |
@@ -202,10 +204,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0494-target-sum) |
 ## Memoization
 |  |
