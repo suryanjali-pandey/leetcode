@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int helper(vector<int>&nums,int n,int i, vector<vector<int>>&dp,int target){
+    bool helper(vector<int>&nums,int n,int i, vector<vector<int>>&dp,int target){
         if(target==0)
             return true;
         if(i>=n)
