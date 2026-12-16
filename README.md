@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/suryanjali-pandey/leetcode/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/suryanjali-pandey/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/suryanjali-pandey/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suryanjali-pandey/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/suryanjali-pandey/leetcode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/suryanjali-pandey/leetcode/tree/master/0022-generate-parentheses) |
 ## Stack
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/suryanjali-pandey/leetcode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/suryanjali-pandey/leetcode/tree/master/0022-generate-parentheses) |
 ## Greedy
 |  |
 | ------- |
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/suryanjali-pandey/leetcode/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/suryanjali-pandey/leetcode/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0494-target-sum) |
 ## Bit Manipulation
