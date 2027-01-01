@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/suryanjali-pandey/leetcode/tree/master/0494-target-sum) |
 | [0506-relative-ranks](https://github.com/suryanjali-pandey/leetcode/tree/master/0506-relative-ranks) |
+| [0994-rotting-oranges](https://github.com/suryanjali-pandey/leetcode/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/suryanjali-pandey/leetcode/tree/master/1046-last-stone-weight) |
 | [1338-reduce-array-size-to-the-half](https://github.com/suryanjali-pandey/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/suryanjali-pandey/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/suryanjali-pandey/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/suryanjali-pandey/leetcode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/suryanjali-pandey/leetcode/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/suryanjali-pandey/leetcode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/suryanjali-pandey/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
@@ -247,4 +249,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/suryanjali-pandey/leetcode/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/suryanjali-pandey/leetcode/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
